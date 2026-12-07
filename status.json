@@ -3,4 +3,4 @@
   { "name": "nl2sql", "state": "idle" },
   { "name": "rag", "state": "idle" },
   { "name": "dbt-ci", "state": "up" }
-], "checkedAt": "2026-12-07T04:29:03Z" }
+], "checkedAt": "2026-12-07T16:00:16Z" }
