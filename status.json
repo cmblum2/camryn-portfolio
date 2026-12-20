@@ -1,6 +1,6 @@
 { "systems": [
   { "name": "site", "state": "up" },
   { "name": "nl2sql", "state": "idle" },
-  { "name": "rag", "state": "up" },
+  { "name": "rag", "state": "idle" },
   { "name": "dbt-ci", "state": "up" }
-], "checkedAt": "2026-12-20T01:36:16Z" }
+], "checkedAt": "2026-12-20T07:27:48Z" }
